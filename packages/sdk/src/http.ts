@@ -1,4 +1,4 @@
-export const DEFAULT_BASE_URL = "https://waitlist-kit.vercel.app"; // <- change to your deployed site before publishing
+export const DEFAULT_BASE_URL = "https://waitlist-inline.vercel.app"; // <- change to your deployed site before publishing
 
 export class WaitlistError extends Error {
   readonly code: string;
