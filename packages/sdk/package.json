@@ -1,8 +1,15 @@
 {
   "name": "waitlist-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Add a waitlist to any website in three lines. No backend, no mail setup: signups collect on one page you can view and export.",
-  "keywords": ["waitlist", "wishlist", "early-access", "signup", "launch", "cli"],
+  "keywords": [
+    "waitlist",
+    "wishlist",
+    "early-access",
+    "signup",
+    "launch",
+    "cli"
+  ],
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -12,19 +19,39 @@
   "jsdelivr": "./dist/index.global.js",
   "exports": {
     ".": {
-      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
-      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
     },
     "./admin": {
-      "import": { "types": "./dist/admin.d.ts", "default": "./dist/admin.js" },
-      "require": { "types": "./dist/admin.d.cts", "default": "./dist/admin.cjs" }
+      "import": {
+        "types": "./dist/admin.d.ts",
+        "default": "./dist/admin.js"
+      },
+      "require": {
+        "types": "./dist/admin.d.cts",
+        "default": "./dist/admin.cjs"
+      }
     },
     "./package.json": "./package.json"
   },
-  "bin": { "waitlist-kit": "./dist/cli.js" },
-  "files": ["dist", "README.md", "LICENSE"],
+  "bin": {
+    "waitlist-kit": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "sideEffects": false,
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "build": "rm -rf dist && tsup",
     "test": "npm run build && node --test test/sdk.test.mjs",

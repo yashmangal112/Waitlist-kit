@@ -106,6 +106,6 @@ Options: `--base-url <url>` (or `WAITLIST_BASE_URL`) to use a self-hosted server
 
 ## Self-hosting
 
-The server is open source: <https://github.com/your-name/waitlist-kit>. Point the client at it with `new Waitlist({ key, baseUrl: "https://waitlist.example.com" })`.
+The server is open source: <https://github.com/yashmangal112/waitlist-kit>. Point the client at it with `new Waitlist({ key, baseUrl: "https://waitlist.example.com" })`.
 
 MIT licensed.
